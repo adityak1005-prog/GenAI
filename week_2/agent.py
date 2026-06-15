@@ -28,7 +28,7 @@ import webbrowser
 import asyncio
 import json
 
-##need to add TUI, write prompts, add alpha xiv server (gemini described how) - tools discover paper and get_paper_content, split panel TUI, error handling, submission.md
+##need to add TUI, write prompts
 load_dotenv()
 
 client = OpenAI(
