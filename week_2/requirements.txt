@@ -1,9 +1,7 @@
+httpx
+mcp
 openai
 python-dotenv
 requests
 trafilatura
 textual
-mcp
-trafilatura
-asyncio
-json
