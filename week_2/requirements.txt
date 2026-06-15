@@ -1,6 +1,9 @@
 openai
 python-dotenv
 requests
-markdownify
 trafilatura
 textual
+mcp
+trafilatura
+asyncio
+json

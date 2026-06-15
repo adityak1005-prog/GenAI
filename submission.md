@@ -1,3 +1,4 @@
+# Week 1
 ## Learnings and Implementation- 
 1. Understood the difference between API and SDK-
     API is how we send the request to the chatbot, SDK is how we easily manage APIs in a coding language
@@ -11,3 +12,5 @@
 ## How to Run-
 Add your OpenRouter key in a .env file with the var name OPENROUTER_API_KEY="Your key"
 Run chatbot.py in the terminal and chat with the bot
+
+# Week 2
